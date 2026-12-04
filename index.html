@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="단위환산">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.json">
+<title>단위 환산기</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #f2f2f7;
+    color: #111;
+    padding: env(safe-area-inset-top) 16px 24px;
+  }
+  h1 { font-size: 22px; margin: 16px 0; }
+  .tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+  .tab {
+    flex: 1; padding: 10px 0; border: none; border-radius: 10px;
+    background: #e0e0e6; font-size: 15px;
+  }
+  .tab.active { background: #007aff; color: #fff; }
+  .row {
+    display: flex; align-items: center; gap: 10px;
+    background: #fff; border-radius: 12px; padding: 12px; margin-bottom: 10px;
+  }
+  .row input {
+    flex: 1; min-width: 0; font-size: 20px; border: none; outline: none;
+    background: transparent;
+  }
+  .row .unit { font-size: 16px; color: #555; white-space: nowrap; }
+</style>
+</head>
+<body>
+<h1>단위 환산기</h1>
+<div class="tabs" id="tabs"></div>
+<div id="rows"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
