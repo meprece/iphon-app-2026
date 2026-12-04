@@ -32,7 +32,7 @@ const CATEGORIES = {
   }
 };
 
-const rowsEl = document.getElementById("rows");
+const rowsEl = document.getElementById("rows"); rowsEl.style.cssText = "display:grid;grid-template-columns:1fr 1fr;column-gap:12px;align-items:start;";
 
 function format(n) {
   if (!isFinite(n)) return "";
@@ -43,7 +43,7 @@ function renderGroup(title, cat) {
   const section = document.createElement("section");
   const heading = document.createElement("h2");
   heading.textContent = title;
-  heading.style.cssText = "font-size:15px;color:#6b6b73;margin:20px 4px 8px;";
+  heading.style.cssText = "font-size:17px;font-weight:700;color:#111;background:#d9dbe3;padding:8px 12px;border-radius:10px;margin:16px 0 10px;";
   section.appendChild(heading);
 
   const inputs = [];
@@ -53,7 +53,7 @@ function renderGroup(title, cat) {
     const input = document.createElement("input");
     input.type = "number";
     input.inputMode = "decimal";
-    input.placeholder = "0";
+    input.placeholder = "0"; input.style.fontSize = "18px";
     input.oninput = function () {
       const v = parseFloat(input.value);
       inputs.forEach(function (other, j) {
