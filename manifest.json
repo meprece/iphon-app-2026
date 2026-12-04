@@ -1,0 +1,9 @@
+{
+  "name": "단위 환산기",
+  "short_name": "단위환산",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f2f2f7",
+  "theme_color": "#007aff",
+  "icons": []
+}
